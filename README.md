@@ -4,7 +4,7 @@
 🧙‍♂️ What is This Sorcery?
 ---
 
-Legneds once said: in the world of trading, nothing matters more than your win rate
+Legends once said: in the world of trading, nothing matters more than your win rate
 
 Stonkton - The perfect little trade tracker app for all you stonk head
 
