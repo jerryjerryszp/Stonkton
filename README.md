@@ -4,6 +4,8 @@
 🧙‍♂️ What is This Sorcery?
 ---
 
+Legneds once said that in the world of trading, nothing matters more than your win rate
+
 The perfect little trade tracker app for all you stonk head
 
 I don't keep your data at all, all just stored offline on your device
